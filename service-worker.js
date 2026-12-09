@@ -1,4 +1,4 @@
-const CACHE = "hannah-avocado-v16-ext";
+const CACHE = "hannah-avocado-v17-ext";
 
 const FILES = [
   "./",
